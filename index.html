@@ -38,8 +38,18 @@
     <meta name="twitter:description" content="Real estate intelligence for serious investors. Smart comps, instant ARV, save and revisit deals from any device." />
     <meta name="twitter:image" content="https://propboxiq.com/assets/og-image.png" />
 
-    <!-- Plausible Analytics -->
-    <script defer data-domain="propboxiq.com" src="https://plausible.io/js/script.js"></script>
+    <!-- Plausible Analytics + custom events -->
+    <script defer data-domain="propboxiq.com" src="https://plausible.io/js/script.manual.outbound-links.js"></script>
+    <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)}</script>
+    <script>
+      // Fire 'Open the app' on any click leading to the app subdomain
+      document.addEventListener('click', function(e){
+        var a = e.target.closest && e.target.closest('a[href*="app.propboxiq.com"]');
+        if (a) { try { plausible('Open the app', { props: { source: a.textContent.trim().slice(0,40) || 'link' } }); } catch(_) {} }
+      }, true);
+      // Track pageviews manually (since we used the manual variant)
+      plausible('pageview');
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
