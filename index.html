@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PropBoxIQ — Real estate intelligence for serious investors</title>
+    <meta
+      name="description"
+      content="PropBoxIQ helps real estate investors underwrite any flip in 30 seconds. Smart comps, instant ARV, save and revisit deals from any device."
+    />
+
+    <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=general-sans@500,600,700&f[]=satoshi@400,500,700,900&f[]=jetbrains-mono@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Top Nav -->
+    <nav class="nav" aria-label="Primary">
+      <a href="#main" class="nav__brand" aria-label="PropBoxIQ home">
+        <svg
+          class="nav__logo"
+          width="32"
+          height="32"
+          viewBox="0 0 80 80"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="PropBoxIQ logo"
+        >
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M10 6 L34 6 Q38 6 38 10 L38 34 Q38 38 34 38 L10 38 Q6 38 6 34 L6 10 Q6 6 10 6 Z M21.30 15.10 Q22.00 14.60 22.70 15.10 L30.00 20.90 L30.00 32.60 Q30.00 38.00 31.50 38.00 L12.50 38.00 Q14.00 38.00 14.00 32.60 L14.00 20.90 L21.30 15.10 Z"
+            fill="#ffffff"
+          />
+          <rect x="42" y="6" width="32" height="32" rx="4" fill="#ffffff" />
+          <rect x="6" y="42" width="32" height="32" rx="4" fill="#ffffff" />
+          <rect x="42" y="42" width="32" height="32" rx="4" fill="#5fd4e7" />
+        </svg>
+        <span class="nav__wordmark">PropBox<span class="nav__wordmark-accent">IQ</span></span>
+      </a>
+      <a class="btn btn--ghost-on-teal" href="https://app.propboxiq.com" target="_blank" rel="noopener noreferrer">Open the app</a>
+    </nav>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <svg class="hero__grid" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <pattern id="hero-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+                <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#5fd4e7" stroke-width="0.6" opacity="0.18" />
+              </pattern>
+              <linearGradient id="grid-fade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#5fd4e7" stop-opacity="0.0" />
+                <stop offset="40%" stop-color="#5fd4e7" stop-opacity="0.12" />
+                <stop offset="100%" stop-color="#5fd4e7" stop-opacity="0.22" />
+              </linearGradient>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#hero-grid)" />
+            <rect width="100%" height="100%" fill="url(#grid-fade)" opacity="0.5" />
+
+            <!-- Faint floating houses -->
+            <g class="hero__house" opacity="0.18" transform="translate(120,120)">
+              <path d="M 0 40 L 40 10 L 80 40 L 80 90 L 0 90 Z" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+              <path d="M 30 90 L 30 65 L 50 65 L 50 90" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+            </g>
+            <g class="hero__house" opacity="0.14" transform="translate(1200,80)">
+              <path d="M 0 40 L 40 10 L 80 40 L 80 90 L 0 90 Z" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+              <path d="M 30 90 L 30 65 L 50 65 L 50 90" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+            </g>
+            <g class="hero__house" opacity="0.12" transform="translate(1300,460)">
+              <path d="M 0 40 L 40 10 L 80 40 L 80 90 L 0 90 Z" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+            </g>
+            <g class="hero__house" opacity="0.10" transform="translate(40,520)">
+              <path d="M 0 40 L 40 10 L 80 40 L 80 90 L 0 90 Z" fill="none" stroke="#7be3f0" stroke-width="1.2" />
+            </g>
+          </svg>
+          <div class="hero__cursor-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero__inner container">
+          <p class="hero__eyebrow">Real estate intelligence</p>
+          <h1 class="hero__title" data-splitting>
+            <span class="hero__title-line">PROPBOX <span class="hero__title-iq">IQ</span></span>
+          </h1>
+          <p class="hero__sub">
+            Underwrite any flip in 30 seconds. Smart comps, instant ARV, and a deal memo your lender will actually read.
+          </p>
+          <div class="hero__ctas">
+            <a class="btn btn--white" href="https://app.propboxiq.com" target="_blank" rel="noopener noreferrer">
+              Open the app
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Floating Deal Card -->
+          <aside class="deal-card" aria-label="Sample deal summary">
+            <div class="deal-card__header">
+              <span class="deal-card__eyebrow">DEAL CARD</span>
+              <span class="deal-card__addr">123 Main St · Anne Arundel, MD</span>
+            </div>
+            <div class="deal-card__score">
+              <div class="deal-card__score-label">Deal Score</div>
+              <div class="deal-card__score-value">
+                <span class="js-count" data-target="94" data-suffix="">0</span><span class="deal-card__score-max">/100</span>
+              </div>
+              <div class="deal-card__bar"><i style="--w:94%"></i></div>
+            </div>
+            <dl class="deal-card__rows">
+              <div class="deal-card__row">
+                <dt>ARV</dt>
+                <dd>$<span class="js-count" data-target="385" data-suffix="K">0</span></dd>
+              </div>
+              <div class="deal-card__row">
+                <dt>ROI</dt>
+                <dd><span class="js-count" data-target="24" data-suffix="%">0</span></dd>
+              </div>
+              <div class="deal-card__row">
+                <dt>Cap rate</dt>
+                <dd><span class="js-count" data-target="9.5" data-decimals="1" data-suffix="%">0</span></dd>
+              </div>
+              <div class="deal-card__row">
+                <dt>Days on market</dt>
+                <dd><span class="js-count" data-target="12" data-suffix="">0</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- WORKFLOW -->
+      <section class="section workflow" aria-labelledby="workflow-title">
+        <div class="container">
+          <header class="section__header">
+            <p class="section__eyebrow">How it works</p>
+            <h2 id="workflow-title" class="section__title">From address to deal memo, in three steps.</h2>
+          </header>
+          <ol class="workflow__grid">
+            <li class="workflow__item">
+              <div class="workflow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="22" cy="22" r="13" stroke="currentColor" stroke-width="2" />
+                  <path d="M32 32l8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <path d="M22 17v10M17 22h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="workflow__step">01</span>
+              <h3 class="workflow__name">Find</h3>
+              <p class="workflow__copy">Drop in any address. We pull comps within a quarter mile, last six months, sized to match.</p>
+            </li>
+            <li class="workflow__item">
+              <div class="workflow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="8" y="14" width="32" height="24" rx="3" stroke="currentColor" stroke-width="2" />
+                  <path d="M14 30l6-8 6 4 8-10" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+                  <circle cx="34" cy="16" r="2" fill="currentColor" />
+                </svg>
+              </div>
+              <span class="workflow__step">02</span>
+              <h3 class="workflow__name">Analyze</h3>
+              <p class="workflow__copy">ARV from the top four comps. ROI, cap rate, holding costs — all live, all editable.</p>
+            </li>
+            <li class="workflow__item">
+              <div class="workflow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M14 8h16l8 8v24a4 4 0 01-4 4H14a4 4 0 01-4-4V12a4 4 0 014-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M30 8v8h8" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M16 26h16M16 32h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="workflow__step">03</span>
+              <h3 class="workflow__name">Close</h3>
+              <p class="workflow__copy">Save the deal, share a polished PDF memo, or email it to your lender — straight from the app.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- COMP MAP + PDF MEMO -->
+      <section class="section split" aria-labelledby="split-title">
+        <div class="container">
+          <header class="section__header section__header--center">
+            <p class="section__eyebrow">Comps + memo</p>
+            <h2 id="split-title" class="section__title">Hyper-local data, lender-ready output.</h2>
+          </header>
+          <div class="split__grid">
+            <article class="split__card split__card--map">
+              <div class="split__copy">
+                <h3>Comps within a quarter mile.</h3>
+                <p>Filters lock to ¼ mile, 6 months, ±15% sqft — auto-expanding to ½ then ¾ mile if the area is thin.</p>
+              </div>
+              <div class="split__img-wrap">
+                <img
+                  class="split__img"
+                  src="./assets/map.png"
+                  alt="PropBoxIQ comp map showing teal pin markers across a residential map with a glowing target property"
+                  loading="lazy"
+                  width="1240"
+                  height="930"
+                />
+              </div>
+            </article>
+            <article class="split__card split__card--memo">
+              <div class="split__copy">
+                <h3>One-tap deal memo.</h3>
+                <p>Generate a clean PDF investment memo with comps, ARV, projections, and risk notes. Email it without leaving the deal.</p>
+              </div>
+              <div class="split__img--memo-wrap">
+                <img
+                  class="split__img--memo"
+                  src="./assets/pdf-memo.png"
+                  alt="Investment Memorandum PDF mockup with PropBoxIQ branding, financial projections and bar charts"
+                  loading="lazy"
+                  width="1080"
+                  height="1080"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURE LIST + PHONE -->
+      <section class="section features" aria-labelledby="features-title">
+        <div class="container features__grid">
+          <div class="features__copy">
+            <p class="section__eyebrow">Built for the field</p>
+            <h2 id="features-title" class="section__title">Everything you need on a driveway walk-through.</h2>
+            <ul class="features__list">
+              <li>
+                <span class="features__check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div><strong>Smart comps</strong> — top four by total sale price, ±15% sqft, last six months.</div>
+              </li>
+              <li>
+                <span class="features__check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div><strong>Instant ARV</strong> — recalculates as you tweak rehab, holding, and exit costs.</div>
+              </li>
+              <li>
+                <span class="features__check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div><strong>Save &amp; revisit</strong> — name a deal, come back tomorrow, share with your team.</div>
+              </li>
+              <li>
+                <span class="features__check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div><strong>Email the memo</strong> — send a polished PDF to a lender in two taps.</div>
+              </li>
+              <li>
+                <span class="features__check" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="none"><path d="M4 10l4 4 8-8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <div><strong>Anne Arundel ready</strong> — county setback rules built in for fast feasibility checks.</div>
+              </li>
+            </ul>
+            <a class="btn btn--primary" href="https://app.propboxiq.com" target="_blank" rel="noopener noreferrer">
+              Open the app
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+          <div class="features__phone">
+            <img
+              src="./assets/phone.png"
+              alt="iPhone mockup showing the PropBoxIQ saved deals screen with property cards"
+              loading="lazy"
+              width="930"
+              height="1240"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Real-time market data</span><span class="marquee__dot">•</span>
+          <span>Top 4 comps by sale price</span><span class="marquee__dot">•</span>
+          <span>Email the memo</span><span class="marquee__dot">•</span>
+          <span>Save &amp; revisit deals</span><span class="marquee__dot">•</span>
+          <span>Anne Arundel setbacks</span><span class="marquee__dot">•</span>
+          <span>Real-time market data</span><span class="marquee__dot">•</span>
+          <span>Top 4 comps by sale price</span><span class="marquee__dot">•</span>
+          <span>Email the memo</span><span class="marquee__dot">•</span>
+          <span>Save &amp; revisit deals</span><span class="marquee__dot">•</span>
+          <span>Anne Arundel setbacks</span><span class="marquee__dot">•</span>
+        </div>
+      </section>
+
+      <!-- CTA Footer -->
+      <section class="cta">
+        <div class="container cta__inner">
+          <h2 class="cta__title">Stop spreadsheeting deals.</h2>
+          <p class="cta__sub">Open PropBoxIQ on your phone the next time you pull up to a property.</p>
+          <a class="btn btn--primary btn--lg" href="https://app.propboxiq.com" target="_blank" rel="noopener noreferrer">
+            Open the app
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a href="#main" class="footer__brand" aria-label="PropBoxIQ home">
+          <svg width="28" height="28" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M10 6 L34 6 Q38 6 38 10 L38 34 Q38 38 34 38 L10 38 Q6 38 6 34 L6 10 Q6 6 10 6 Z M21.30 15.10 Q22.00 14.60 22.70 15.10 L30.00 20.90 L30.00 32.60 Q30.00 38.00 31.50 38.00 L12.50 38.00 Q14.00 38.00 14.00 32.60 L14.00 20.90 L21.30 15.10 Z"
+              fill="#0a0e12"
+            />
+            <rect x="42" y="6" width="32" height="32" rx="4" fill="#0a0e12" />
+            <rect x="6" y="42" width="32" height="32" rx="4" fill="#0a0e12" />
+            <rect x="42" y="42" width="32" height="32" rx="4" fill="#126D85" />
+          </svg>
+          <span class="footer__wordmark">PropBox<span style="color:#126D85">IQ</span></span>
+        </a>
+        <p class="footer__copy">© 2026 PropBoxIQ. Built for the modern investor.</p>
+        <a class="footer__cta" href="https://app.propboxiq.com" target="_blank" rel="noopener noreferrer">app.propboxiq.com →</a>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
